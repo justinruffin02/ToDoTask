@@ -1,0 +1,71 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lld / %lld Completed" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld / %2$lld Completed"
+          }
+        }
+      }
+    },
+    "%lld%%" : {
+
+    },
+    "Add Task" : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Group Name" : {
+
+    },
+    "Home" : {
+
+    },
+    "Insert the name of your group" : {
+
+    },
+    "New Group Creator" : {
+
+    },
+    "Profile not found" : {
+
+    },
+    "Save" : {
+
+    },
+    "Select a Group" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select a Group"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar Texto"
+          }
+        }
+      }
+    },
+    "Select Icon" : {
+
+    },
+    "Select the working profile" : {
+
+    },
+    "Task Progress" : {
+
+    },
+    "Task Title" : {
+
+    }
+  },
+  "version" : "1.0"
+}
